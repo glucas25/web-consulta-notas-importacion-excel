@@ -1,1 +1,17 @@
-import { describe, it, expect } from 'vitest'\n\ndescribe('Simple Test', () => {\n  it('should run basic math test', () => {\n    expect(2 + 2).toBe(4)\n  })\n\n  it('should test string operations', () => {\n    const greeting = 'Hello World'\n    expect(greeting).toContain('World')\n  })\n\n  it('should test array operations', () => {\n    const numbers = [1, 2, 3, 4, 5]\n    expect(numbers).toHaveLength(5)\n    expect(numbers).toContain(3)\n  })\n})
+import { describe, it, expect } from 'vitest';
+
+describe('Basic operations', () => {
+  it('adds numbers', () => {
+    expect(2 + 2).toBe(4);
+  });
+
+  it('checks string contents', () => {
+    expect('Hello World').toContain('World');
+  });
+
+  it('checks array contents', () => {
+    const numbers = [1, 2, 3, 4, 5];
+    expect(numbers).toHaveLength(5);
+    expect(numbers).toContain(3);
+  });
+});
